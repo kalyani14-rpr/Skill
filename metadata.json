@@ -1,0 +1,8 @@
+{
+  "name": "Skill2Career",
+  "description": "Discover Your Skills. Explore Your Career. Achieve Your Goals. AI-powered career guidance, skill gap analysis, learning roadmaps, and job discovery platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
